@@ -1,13 +1,13 @@
 # HoYoLAB Auto Daily Check-In
 
-Automatically checks in to HoYoLAB daily for Genshin Impact, Honkai: Star Rail, and Zenless Zone Zero using GitHub Actions.
+Automatically checks in to HoYoLAB daily for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, and Petit Planet using GitHub Actions.
 
 ---
 
 ## Features
 
 - Daily automated check-in via GitHub Actions cron schedule
-- Supports Genshin Impact, Honkai: Star Rail, and Zenless Zone Zero
+- Supports Hoyoverse: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Petit Planet
 - Email notification on check-in failure
 - Monthly keepalive workflow to prevent GitHub from disabling scheduled workflows
 - Secrets managed securely via GitHub Environment secrets
