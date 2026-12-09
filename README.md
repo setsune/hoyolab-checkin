@@ -212,3 +212,4 @@ Open `main.py` in Notepad++ → Edit → Blank Operations → **Tab to Space**, 
 | Genshin Impact | Global (HoYoLAB) |
 | Honkai: Star Rail | Global (HoYoLAB) |
 | Zenless Zone Zero | Global (HoYoLAB) |
+| Petit Planet | Global (HoYoLAB) |
