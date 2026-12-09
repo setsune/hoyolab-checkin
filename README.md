@@ -88,7 +88,8 @@ Daily at 12pm (PDT)
   Run main.py
   ├── Check in: Genshin Impact
   ├── Check in: Honkai: Star Rail
-  └── Check in: Zenless Zone Zero
+  ├── Check in: Zenless Zone Zero
+  └── Check in: Petit Planet
        │
     failures? ──► Send failure email
        │
