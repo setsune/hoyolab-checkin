@@ -32,6 +32,7 @@ GAMES = {
     "genshin":  True,   # Genshin Impact
     "starrail": True,   # Honkai: Star Rail
     "zzz":      True,   # Zenless Zone Zero
+    "petit":    False,  # Petit Planet
 }
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -54,6 +55,7 @@ EMAIL_RECIPIENT    = EMAIL_SENDER
 GAME_GI_AID  = os.environ.get("GAME_GI_AID")
 GAME_HSR_AID = os.environ.get("GAME_HSR_AID")
 GAME_ZZZ_AID = os.environ.get("GAME_ZZZ_AID")
+GAME_PP_AID  = os.environ.get("GAME_PP_AID")
 
 GAME_CONFIGS = {
     "genshin": {
@@ -80,6 +82,14 @@ GAME_CONFIGS = {
         "referer": f"https://act.hoyolab.com/bbs/event/signin/zzz/{GAME_ZZZ_AID}.html?act_id={GAME_ZZZ_AID}",
         "clienttype": "4",
     },
+    "petit": {
+        "name": "Petit Planet",
+        "url": "https://sg-act-public-api.hoyolab.com/event/luna/hyg/os/sign",
+        "params": {"lang": "en-us"},
+        "body": {"act_id": GAME_PP_AID},
+        "referer": f"https://act.hoyolab.com/planet/mx-community/signin/index.html?act_id={GAME_PP_AID}",
+        "clienttype": "5",
+     },
 }
 
 # ─────────────────────────────────────────────
