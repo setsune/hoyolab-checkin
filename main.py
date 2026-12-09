@@ -29,16 +29,15 @@ COOKIE = "; ".join([
 
 # Toggle which games to check in for
 GAMES = {
-    "genshin":  True,   # Genshin Impact
-    "starrail": True,   # Honkai: Star Rail
-    "zzz":      True,   # Zenless Zone Zero
-    "petit":    True,  # Petit Planet
+    "genshin":  True,    # Genshin Impact
+    "starrail": True,    # Honkai: Star Rail
+    "zzz":      True,    # Zenless Zone Zero
+    "petit":    True,    # Petit Planet
 }
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 
-# avoids rate limiting
-DELAY_BETWEEN = 5
+DELAY_BETWEEN = 5    # avoids rate limiting
 
 # ─────────────────────────────────────────────
 #  EMAIL CONFIGURATION
