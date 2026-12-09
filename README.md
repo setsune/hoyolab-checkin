@@ -42,6 +42,7 @@ Go to **Settings → Environments → production** and add the following:
 | `GAME_GI_AID` | Genshin Impact activity ID |
 | `GAME_HSR_AID` | Honkai: Star Rail activity ID |
 | `GAME_ZZZ_AID` | Zenless Zone Zero activity ID |
+| `GAME_PP_AID` | Petit Planet activity ID |
 
 ---
 
@@ -155,6 +156,7 @@ EMAIL_APP_PASSWORD=your_app_password
 GAME_GI_AID=e202102251931481
 GAME_HSR_AID=e202303301540311
 GAME_ZZZ_AID=e202406031448091
+GA<E_PP_AID=e202611201450041
 ```
 
 Install dependencies:
