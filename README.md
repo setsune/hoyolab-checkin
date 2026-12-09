@@ -1,13 +1,13 @@
 # HoYoLAB Auto Daily Check-In
 
-Automatically checks in to HoYoLAB daily for Genshin Impact, Honkai: Star Rail, and Zenless Zone Zero using GitHub Actions.
+Automatically checks in to HoYoLAB daily for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, and Petit Planet using GitHub Actions.
 
 ---
 
 ## Features
 
 - Daily automated check-in via GitHub Actions cron schedule
-- Supports Genshin Impact, Honkai: Star Rail, and Zenless Zone Zero
+- Supports Hoyoverse: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Petit Planet
 - Email notification on check-in failure
 - Monthly keepalive workflow to prevent GitHub from disabling scheduled workflows
 - Secrets managed securely via GitHub Environment secrets
@@ -42,6 +42,7 @@ Go to **Settings → Environments → production** and add the following:
 | `GAME_GI_AID` | Genshin Impact activity ID |
 | `GAME_HSR_AID` | Honkai: Star Rail activity ID |
 | `GAME_ZZZ_AID` | Zenless Zone Zero activity ID |
+| `GAME_PP_AID` | Petit Planet activity ID |
 
 ---
 
@@ -87,7 +88,8 @@ Daily at 12pm (PDT)
   Run main.py
   ├── Check in: Genshin Impact
   ├── Check in: Honkai: Star Rail
-  └── Check in: Zenless Zone Zero
+  ├── Check in: Zenless Zone Zero
+  └── Check in: Petit Planet
        │
     failures? ──► Send failure email
        │
@@ -155,6 +157,7 @@ EMAIL_APP_PASSWORD=your_app_password
 GAME_GI_AID=e202102251931481
 GAME_HSR_AID=e202303301540311
 GAME_ZZZ_AID=e202406031448091
+GAME_PP_AID=e202611201450041
 ```
 
 Install dependencies:
@@ -210,3 +213,4 @@ Open `main.py` in Notepad++ → Edit → Blank Operations → **Tab to Space**, 
 | Genshin Impact | Global (HoYoLAB) |
 | Honkai: Star Rail | Global (HoYoLAB) |
 | Zenless Zone Zero | Global (HoYoLAB) |
+| Petit Planet | Global (HoYoLAB) |
