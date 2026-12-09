@@ -81,6 +81,7 @@ GAME_CONFIGS = {
         "body": {"act_id": GAME_ZZZ_AID},
         "referer": f"https://act.hoyolab.com/bbs/event/signin/zzz/{GAME_ZZZ_AID}.html?act_id={GAME_ZZZ_AID}",
         "clienttype": "4",
+        "signgame": "zzz",
     },
     "petit": {
         "name": "Petit Planet",
@@ -89,6 +90,7 @@ GAME_CONFIGS = {
         "body": {"act_id": GAME_PP_AID},
         "referer": f"https://act.hoyolab.com/planet/mx-community/signin/index.html?act_id={GAME_PP_AID}",
         "clienttype": "5",
+        "signgame": "hyg",
      },
 }
 
@@ -139,8 +141,8 @@ def check_in(game_key: str):
         "x-rpc-language":    "en-us",
     }
     
-    if game_key == "zzz":
-        headers["x-rpc-signgame"] = "zzz"
+    if signgame := config.get("signgame"):
+        headers["x-rpc-signgame"] = signgame
         
     try:
         response = requests.post(
